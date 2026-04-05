@@ -1,0 +1,1 @@
+{"name":"config","version":"1.0.0","description":"Config manager from scratch","type":"module","scripts":{"test":"node --test src/**/*.test.js"}}
